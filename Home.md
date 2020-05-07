@@ -4,4 +4,4 @@ The plugin allows you to display different files and streams on the cast receive
 This plugin works on Android and iOS devices and does not work in the Editor or on desktop platforms!
 The plugin has been developed with Unity 2018.4.20f1. The core functionality should work on the previous versions, but you will not be able to check out the demo scene.
 
-Take a look at the [Setup guide](https://github.com/NinevaStudios/unitycastdocs/wiki/Setup) for the instructions on how to start working with the plugin.
+Take a look at the [Setup guide](https://github.com/gvax-dev/ucastdocs/wiki/Setup) for the instructions on how to start working with the plugin.
