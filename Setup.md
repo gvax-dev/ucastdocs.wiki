@@ -10,6 +10,6 @@ Make sure you provide the same package name in the Unity project that is registe
 
 [CastManager](https://github.com/gvax-dev/ucastdocs/wiki/CastManager.cs) class is the main entry point for the Cast integration into your Unity project.
 
-***Note!*** You should add the Access Wifi Information capability in XCode project after building with Unity in order for the Cast functionality to work correctly!
+***Note!*** You should add the **Access Wifi Information** capability in XCode project after building with Unity in order for the Cast functionality to work correctly!
 
-For Android you will need to enter the correct package name in the Cast/Android/AndroidManifest.xml file.
+For Android you will need to enter the correct package name in the **Cast/Android/AndroidManifest.xml** file.
