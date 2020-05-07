@@ -11,7 +11,7 @@ print($"Started session with device. Name: {device.GetFriendlyName()}, " +
 	$" service port: {device.GetServicePort()}.");
 ```
 
-You can also obtain a reference to the [Remote media client](https://github.com/NinevaStudios/unitycastdocs/wiki/CastRemoteMediaClient.cs) object that is responsible for the media playback on the Cast device:
+You can also obtain a reference to the [Remote media client](https://github.com/gvax-dev/ucastdocs/wiki/CastRemoteMediaClient.cs) object that is responsible for the media playback on the Cast device:
 
 ```csharp
 CastRemoteMediaClient mediaClient = session.GetRemoteMediaClient();
