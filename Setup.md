@@ -8,7 +8,7 @@ While the application is not yet published in the cast console, you will have to
 After the initial setup is complete, you can move on to the Cast functionality integration into your Unity application.
 Make sure you provide the same package name in the Unity project that is registered in the Cast console.
 
-[CastManager](https://github.com/NinevaStudios/unitycastdocs/wiki/CastManager.cs) class is the main entry point for the Cast integration into your Unity project.
+[CastManager](https://github.com/gvax-dev/ucastdocs/wiki/CastManager.cs) class is the main entry point for the Cast integration into your Unity project.
 
 ***Note!*** You should add the Access Wifi Information capability in XCode project after building with Unity in order for the Cast functionality to work correctly!
 
