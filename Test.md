@@ -1,4 +1,4 @@
-**The plugin works ONLY on Android/iOS devices and does not work on desktop platforms and in Editor!**
+<STRONG>The plugin works ONLY on Android/iOS devices and does not work on desktop platforms and in Editor!</STRONG>
 
 <STRONG><a href="https://www.w3schools.com">*DOWNLOAD THE ANDROID APK DEMO APPLICATION HERE*</a></STRONG>
 <BR>
@@ -6,8 +6,7 @@
 
 <strong> Unity plugin for fast and flexible Google Cast&reg;  implementation in your application</strong>
 <BR>
-<BR>
 + Fast and flexible implementation <BR>
 + Simple and intuitive API<BR>
 + Same implementation for both iOS and Android<BR>
-+
++ All sources included - you can modify them for your specific purposes<BR> 
