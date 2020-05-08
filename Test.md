@@ -2,7 +2,7 @@
 
 <STRONG><a href="https://www.w3schools.com">*DOWNLOAD THE ANDROID APK DEMO APPLICATION HERE*</a></STRONG>
 <BR>
-<a href="https://dev.gvax.tv">Webpage</a> &brvbar; <a href="https://dev.gvax.tv/support/UnityuCASTdocumentation.pdf">Documentation</a>
+<a href="https://dev.gvax.tv">Webpage</a> &brvbar; <a href="https://dev.gvax.tv/support/UnityuCASTdocumentation.pdf">Documentation</a> &brvbar; <a href="https://github.com/gvax-dev/ucastdocs/wiki">Wiki</a>
 
 <strong> Unity plugin for fast and flexible Google Cast&reg;  implementation in your application</strong>
 <BR>
