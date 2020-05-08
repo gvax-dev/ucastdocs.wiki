@@ -6,13 +6,7 @@ iOS &amp; Android version of uCAST:<BR>
 <strong> Unity plugin for fast and flexible Google Cast&reg;  implementation in your App</strong>
 <BR>
 <BR>
-+ <strong>*NEW*</strong> Unity 2019 Support<BR>
 + Fast and flexible<BR> implementation
-+ One API for video playback on all supported platforms<BR>
-+ 4K video (on supported hardware)<BR>
-
-+ Transparency support<BR>
-+ Subtitle support<BR>
-+ Unity Pro 4.7 - 2019.x supported<BR>
-+ In-editor playback for Windows and Mac<BR>
-+ Version for iOS, Android<BR>
++ Simple and intuitive API<BR>
++ Same implementation for both iOS and Android<BR>
++
