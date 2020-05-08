@@ -4,7 +4,7 @@
 <BR>
 <a href="https://dev.gvax.tv">Webpage</a> &brvbar; <a href="https://dev.gvax.tv/support/UnityuCASTdocumentation.pdf">Documentation</a>
 
-<strong> Unity plugin for fast and flexible Google Cast&reg;  implementation in your App</strong>
+<strong> Unity plugin for fast and flexible Google Cast&reg;  implementation in your application</strong>
 <BR>
 <BR>
 + Fast and flexible implementation <BR>
